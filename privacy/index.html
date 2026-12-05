@@ -202,7 +202,7 @@
         <div><strong>Application:</strong> JARVIS Launcher</div>
         <div><strong>Publisher:</strong> Beyond Vision Software</div>
         <div><strong>Effective Date:</strong> November 11, 2026</div>
-        <div><strong>Last Updated:</strong> November 18, 2026</div>
+        <div><strong>Last Updated:</strong> December 5, 2026</div>
       </div>
     </header>
 
@@ -323,7 +323,7 @@
 
     <!-- Section 3 -->
     <section>
-      <h2>3. Advertising &amp; Third-Party SDK Disclosures</h2>
+      <h2>3. Advertising, In-App Purchases &amp; Third-Party SDK Disclosures</h2>
       <h3>A. Google AdMob</h3>
       <p>
         JARVIS Launcher integrates the <strong>Google Mobile Ads SDK</strong> (<code>com.google.android.gms.ads</code>)
@@ -332,7 +332,7 @@
       <ul>
         <li>
           <strong>Purpose:</strong> Allows users to voluntarily watch a video ad to recharge in-app JARVIS gems or
-          unlock HUD presets for free without purchasing a paid subscription.
+          temporarily unlock futuristic JARVIS HUD access without making a paid purchase.
         </li>
         <li>
           <strong>User Initiated:</strong> Rewarded ads are never displayed automatically; they only load and run when
@@ -349,7 +349,31 @@
         </li>
       </ul>
 
-      <h3>B. Zero Behavioral Tracking or Telemetry</h3>
+      <h3>B. In-App Purchases (Google Play Billing)</h3>
+      <p>
+        JARVIS Launcher offers an optional one-time <strong>JARVIS Pro</strong> lifetime upgrade using the
+        <strong>Google Play Billing Library</strong> (<code>com.android.billingclient:billing-ktx</code>):
+      </p>
+      <ul>
+        <li>
+          <strong>Payment Processing:</strong> All payment transactions, billing information, receipts, and refunds are
+          processed directly and securely by <strong>Google Play</strong> in accordance with <a
+            href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and
+          the
+          Google Play Terms of Service.
+        </li>
+        <li>
+          <strong>No Financial Data Collected:</strong> Beyond Vision Software never accesses, collects, or stores
+          credit card numbers, banking credentials, or billing addresses.
+        </li>
+        <li>
+          <strong>Purchase Verification &amp; Restoration:</strong> The app queries Google Play Billing locally on your
+          device to verify active ownership, restore Pro access on reinstall or device transfer, and reflect refunds.
+          Entitlement status is cached locally on-device.
+        </li>
+      </ul>
+
+      <h3>C. Zero Behavioral Tracking or Telemetry</h3>
       <p>
         JARVIS Launcher contains <strong>no</strong> third-party user tracking SDKs, analytics suites, or telemetry
         tools (e.g., Firebase Analytics, AppsFlyer, Facebook SDK, or Mixpanel). We do not build user profiles or track
@@ -361,7 +385,7 @@
     <section>
       <h2>4. Data Retention &amp; User Deletion Rights</h2>
       <p>
-        All launcher configuration data, widget layouts, custom styles, gem balances, and AI conversation histories
+        All launcher configuration data, widget layouts, custom styles, and AI conversation histories
         reside locally on your device.
       </p>
       <p>
